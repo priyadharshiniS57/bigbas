@@ -1,0 +1,296 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+}
+
+
+.nav{
+  
+  position: relative;
+  height: 70px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  
+}
+
+
+
+.nav img{
+    width: 100px;
+    height: 90px;
+    padding: 5px;
+}
+
+.nav span{
+    display: flex;
+    gap: 20px;
+    margin-right: 60px;
+}
+
+.icon1{
+    font-size: 30px;
+    color: red;
+    cursor: pointer;
+   
+}
+
+.icon2{
+    font-size: 30px;
+    cursor: pointer;
+}
+.icon3 {
+  font-size: 25px;
+}
+
+.cartsidebar {
+  position: absolute;
+  right: 0;
+  top:100%;
+  width: 320px;
+  background: white;
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.carttable {
+  width: 100%;
+
+}
+
+.carttable th,
+.carttable td {
+  border: 1px solid rgb(161, 154, 154);
+  padding: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.carttable th {
+  background-color: rgb(182, 172, 172);
+}
+
+
+
+
+
+.banner{
+    width: 100%;
+    height: 65vh;                
+    min-height: 300px;
+    max-height: 450px;
+    margin: 20px 0;
+    background-image: url("https://www.bizzbuzz.news/h-upload/2021/02/18/951515-tata-group.jpg");
+    background-size: cover;    
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+}
+
+
+.fullcontainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+
+.fullcontainer .card{
+    width: 300px;
+    height: 420px;
+    padding: 20px;
+    margin: 25px;
+    background-color: white;
+    box-shadow: 3px 5px 15px gray;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s ease-in-out;
+}
+
+.fullcontainer .card:hover{
+    transform: translateY(-5px);
+}
+
+.fullcontainer img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+
+.card h4{
+    color: rgb(91, 85, 85);
+    font-family: cursive;
+}
+
+.card h3{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 5px 0;
+}
+
+
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+
+.logo3{
+    font-size: 30px;
+    color: red;
+    cursor: pointer;
+}
+
+.logo4{
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.logo3:hover,
+.logo4:hover{
+    transform: scale(1.2);
+}
+
+
+.btncontainer{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+
+.newbtnadd{
+    width: 180px;
+    height: 45px;
+    border-radius: 25px;
+    border: 2px solid red;
+    background-color: white;
+    color:red;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+.newbtnadd:hover{
+    background-color: red;
+    color: white;
+    transform: scale(1.05);
+}
+
+.newbtnadd:active{
+    transform: scale(0.95);
+}
+
+
+.newbtncount{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid red;
+    border-radius: 25px;
+    padding: 5px 12px;
+    gap: 12px;
+}
+
+
+.newbtncount1,.newbtncount2{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+   background-color: red;
+    color: white;
+   font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     cursor: pointer;
+    
+}
+
+.newbtncount1:hover,.newbtncount2:hover{
+    background-color: red;
+    transform: scale(1.1);
+}
+
+.newbtncount1:active,.newbtncount2:active{
+    transform: scale(0.95);
+}
+
+
+.numb{
+    width: 30px;
+    text-align: center;
+   font-size: 16px;
+    font-weight: 600;
+    color: black;
+}
+/* for details page */
+
+.detailsinside{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background-color: whitesmoke;
+   
+
+}
+.details{
+    text-align:start;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px gray;
+    background-color: white;
+    box-shadow: 2px 5px 8px gray;
+    padding: 50px;
+}
+
+.details img{
+    width: 400px;
+    height: 250px;
+}
+.details h5{
+    font-family:serif;
+    font-size: 20px;
+    text-transform: capitalize;
+   
+}
+.details p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+.details h1{
+    text-align: center;
+    font-family:cursive;
+   
+}
+.details h4{
+    color: blue;
+     text-align: end;
+}
+.details h3{
+    color:rgb(7, 61, 2);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     
+}
